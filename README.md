@@ -40,8 +40,8 @@ event and ticket booking platform backend built with node.js, typescript, expres
 | variable | description | example |
 | :--- | :--- | :--- |
 | `port` | server port | `5000` |
-| `database_url` | postgresql connection url | `postgresql://postgres:password@localhost:5432/eventhive` |
-| `jwt_secret` | secret key for signing jwts | `your_jwt_secret_key_here` |
+| `database_url` | postgresql connection url | `postgresql://neondb_owner:npg_ot9wWA8eqHyR@ep-falling-cherry-binw67aj.c-5.ap-southeast-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require` |
+| `jwt_secret` | secret key for signing jwts | `abdulahad000` |
 | `jwt_expires_in` | token expiration duration | `7d` |
 
 ## api endpoints
@@ -70,5 +70,5 @@ event and ticket booking platform backend built with node.js, typescript, expres
 
 ## links
 
-- **live deployment:** `movie-box-tan.vercel.app`
+- **live deployment:** `nodejs-project-in-programming-hero.vercel.app`
 - **interview video:** `https://drive.google.com/file/d/1db_Kf6OGnTZ_UIl1mU4tMq1X9Jdf8zzC/view?usp=drive_link` , `https://drive.google.com/file/d/1pJ4WG3dHQzb__zk_lv0Y_eYJNYCWO91o/view?usp=drive_link`
